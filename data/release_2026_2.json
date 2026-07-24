@@ -1,0 +1,142 @@
+{
+  "release": {
+    "name": "Digital Banking Platform",
+    "version": "2026.2",
+    "description": "Q2 2026 Banking Release"
+  },
+  "epics": [
+    {
+      "name": "Customer Authentication",
+      "priority": "Highest",
+      "stories": [
+        {
+          "name": "User Login",
+          "priority": "Highest",
+          "tasks": [
+            "Design Login Screen",
+            "Develop Authentication API",
+            "Integrate Authentication Service",
+            "Unit Testing",
+            "Integration Testing",
+            "UAT Validation"
+          ]
+        },
+        {
+          "name": "Multi-Factor Authentication",
+          "priority": "Highest",
+          "tasks": [
+            "Implement OTP Service",
+            "SMS Gateway Integration",
+            "Email Verification",
+            "Integration Testing"
+          ]
+        },
+        {
+          "name": "Forgot Password",
+          "priority": "High",
+          "tasks": [
+            "Password Reset API",
+            "Reset Email Template",
+            "Security Validation",
+            "Testing"
+          ]
+        },
+        {
+          "name": "User Registration",
+          "priority": "High",
+          "tasks": [
+            "Registration API",
+            "Registration UI",
+            "Email Verification",
+            "Regression Testing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Account Management",
+      "priority": "High",
+      "stories": [
+        {
+          "name": "View Account Details",
+          "priority": "High",
+          "tasks": [
+            "Customer API",
+            "Account Summary UI",
+            "Testing"
+          ]
+        },
+        {
+          "name": "Transaction History",
+          "priority": "Medium",
+          "tasks": [
+            "Transaction Service",
+            "Pagination",
+            "Export to CSV",
+            "Testing"
+          ]
+        },
+        {
+          "name": "Download Statements",
+          "priority": "Medium",
+          "tasks": [
+            "PDF Statement Generation",
+            "Statement Download",
+            "Testing"
+          ]
+        },
+        {
+          "name": "Update Customer Profile",
+          "priority": "Medium",
+          "tasks": [
+            "Profile API",
+            "Address Validation",
+            "Regression Testing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Payments",
+      "priority": "Highest",
+      "stories": [
+        {
+          "name": "Internal Transfers",
+          "priority": "Highest",
+          "tasks": [
+            "Transfer API",
+            "Balance Validation",
+            "Testing"
+          ]
+        },
+        {
+          "name": "External Transfers",
+          "priority": "Highest",
+          "tasks": [
+            "ACH Integration",
+            "Bank Validation",
+            "Testing"
+          ]
+        },
+        {
+          "name": "Bill Payments",
+          "priority": "High",
+          "tasks": [
+            "Biller Integration",
+            "Payment Confirmation",
+            "Testing"
+          ]
+        },
+        {
+          "name": "Scheduled Payments",
+          "priority": "Medium",
+          "tasks": [
+            "Scheduler Service",
+            "Reminder Notifications",
+            "Testing"
+          ]
+        }
+      ]
+    }
+  ]
+}

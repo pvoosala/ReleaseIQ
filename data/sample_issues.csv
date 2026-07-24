@@ -1,0 +1,28 @@
+Type,Summary,Priority
+Epic,User Management,High
+Epic,Dashboard,High
+Epic,Notifications,Medium
+Epic,Reporting,Medium
+Epic,API Integration,High
+Story,User can log in,High
+Story,User can log out,Medium
+Story,User can reset password,High
+Story,Dashboard displays project metrics,Medium
+Story,Export reports to PDF,Medium
+Story,Receive email notifications,Medium
+Story,Search issues,Low
+Story,Filter issues by status,Low
+Story,Assign issue to user,Medium
+Story,View release summary,Medium
+Task,Login fails with special characters,Highest
+Task,Dashboard takes more than 10 seconds to load,High
+Task,Export button not responding,High
+Task,Notification email not received,Medium
+Task,Incorrect issue count displayed,Medium
+Task,Application crashes on refresh,Highest
+Task,Execute regression testing,Medium
+Task,Smoke test release build,Medium
+Task,Validate deployment,High
+Task,Update release notes,Low
+Task,Review security findings,High
+Task,Verify API endpoints,Medium

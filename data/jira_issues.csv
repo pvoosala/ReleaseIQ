@@ -1,0 +1,6 @@
+Key,Summary,Type,Status,Priority,Assignee
+KAN-5,Implement this work item from your IDE or terminal,Subtask,To Do,None,Unassigned
+KAN-4,Delegate this work item to a coding agent,Subtask,To Do,None,Unassigned
+KAN-3,Connect Atlassian Rovo MCP to your local coding tools,Task,To Do,None,Unassigned
+KAN-2,Connect your coding agent to Jira,Task,To Do,None,Unassigned
+KAN-1,Start here: Add your team's work,Task,To Do,None,Unassigned
